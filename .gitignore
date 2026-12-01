@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Large source databases and archives
+*.db
+*.sqlite
+*.sqlite3
+*.tar.gz
+
+# Temporary extraction directories
+ndt_repo/
+NDT-BIN-Database-main/
+
+# Local verification artifacts
+.playwright-mcp/

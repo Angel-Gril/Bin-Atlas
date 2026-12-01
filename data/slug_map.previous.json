@@ -1,0 +1,1282 @@
+{
+ "abkhazia": {
+  "cc": "AB",
+  "name": "Abkhazia",
+  "banks": 0
+ },
+ "afghanistan": {
+  "cc": "AF",
+  "name": "Afghanistan",
+  "banks": 10
+ },
+ "aland-islands": {
+  "cc": "AX",
+  "name": "",
+  "banks": 0
+ },
+ "albania": {
+  "cc": "AL",
+  "name": "Albania",
+  "banks": 24
+ },
+ "algeria": {
+  "cc": "DZ",
+  "name": "Algeria",
+  "banks": 11
+ },
+ "american-samoa": {
+  "cc": "AS",
+  "name": "American Samoa",
+  "banks": 3
+ },
+ "andorra": {
+  "cc": "AD",
+  "name": "Andorra",
+  "banks": 17
+ },
+ "angola": {
+  "cc": "AO",
+  "name": "Angola",
+  "banks": 31
+ },
+ "anguilla": {
+  "cc": "AI",
+  "name": "Anguilla",
+  "banks": 10
+ },
+ "antarctica": {
+  "cc": "AQ",
+  "name": "Antarctica",
+  "banks": 0
+ },
+ "antigua-and-barbuda": {
+  "cc": "AG",
+  "name": "Antigua and Barbuda",
+  "banks": 35
+ },
+ "argentina": {
+  "cc": "AR",
+  "name": "Argentina",
+  "banks": 200
+ },
+ "armenia": {
+  "cc": "AM",
+  "name": "Armenia",
+  "banks": 34
+ },
+ "aruba": {
+  "cc": "AW",
+  "name": "Aruba",
+  "banks": 14
+ },
+ "australia": {
+  "cc": "AU",
+  "name": "Australia",
+  "banks": 200
+ },
+ "austria": {
+  "cc": "AT",
+  "name": "Austria",
+  "banks": 94
+ },
+ "azerbaijan": {
+  "cc": "AZ",
+  "name": "Azerbaijan",
+  "banks": 99
+ },
+ "bahamas": {
+  "cc": "BS",
+  "name": "Bahamas",
+  "banks": 35
+ },
+ "bahrain": {
+  "cc": "BH",
+  "name": "Bahrain",
+  "banks": 79
+ },
+ "bangladesh": {
+  "cc": "BD",
+  "name": "Bangladesh",
+  "banks": 99
+ },
+ "barbados": {
+  "cc": "BB",
+  "name": "Barbados",
+  "banks": 24
+ },
+ "belarus": {
+  "cc": "BY",
+  "name": "Belarus",
+  "banks": 112
+ },
+ "belgium": {
+  "cc": "BE",
+  "name": "Belgium",
+  "banks": 139
+ },
+ "belize": {
+  "cc": "BZ",
+  "name": "Belize",
+  "banks": 28
+ },
+ "benin": {
+  "cc": "BJ",
+  "name": "Benin",
+  "banks": 17
+ },
+ "bermuda": {
+  "cc": "BM",
+  "name": "Bermuda",
+  "banks": 18
+ },
+ "bhutan": {
+  "cc": "BT",
+  "name": "Bhutan",
+  "banks": 5
+ },
+ "bolivia": {
+  "cc": "BO",
+  "name": "Bolivia",
+  "banks": 35
+ },
+ "bosnia-and-herzegovina": {
+  "cc": "BA",
+  "name": "Bosnia and Herzegovina",
+  "banks": 55
+ },
+ "botswana": {
+  "cc": "BW",
+  "name": "Botswana",
+  "banks": 26
+ },
+ "bouvet-island": {
+  "cc": "BV",
+  "name": "Bouvet Island",
+  "banks": 0
+ },
+ "brazil": {
+  "cc": "BR",
+  "name": "Brazil",
+  "banks": 200
+ },
+ "british-indian-ocean-territory": {
+  "cc": "IO",
+  "name": "British Indian Ocean Territory",
+  "banks": 0
+ },
+ "brunei-darussalam": {
+  "cc": "BN",
+  "name": "Brunei Darussalam",
+  "banks": 20
+ },
+ "bulgaria": {
+  "cc": "BG",
+  "name": "Bulgaria",
+  "banks": 103
+ },
+ "burkina-faso": {
+  "cc": "BF",
+  "name": "Burkina Faso",
+  "banks": 16
+ },
+ "burundi": {
+  "cc": "BI",
+  "name": "Burundi",
+  "banks": 6
+ },
+ "cambodia": {
+  "cc": "KH",
+  "name": "Cambodia",
+  "banks": 67
+ },
+ "cameroon": {
+  "cc": "CM",
+  "name": "Cameroon",
+  "banks": 22
+ },
+ "canada": {
+  "cc": "CA",
+  "name": "Canada",
+  "banks": 200
+ },
+ "cape-verde": {
+  "cc": "CV",
+  "name": "Cape Verde",
+  "banks": 13
+ },
+ "caribbean-netherlands": {
+  "cc": "BQ",
+  "name": "",
+  "banks": 4
+ },
+ "cayman-islands": {
+  "cc": "KY",
+  "name": "Cayman Islands",
+  "banks": 50
+ },
+ "central-african-republic": {
+  "cc": "CF",
+  "name": "Central African Republic",
+  "banks": 2
+ },
+ "chad": {
+  "cc": "TD",
+  "name": "Chad",
+  "banks": 9
+ },
+ "charge-card": {
+  "cc": "",
+  "name": "",
+  "banks": 0
+ },
+ "chile": {
+  "cc": "CL",
+  "name": "Chile",
+  "banks": 85
+ },
+ "china": {
+  "cc": "CN",
+  "name": "China",
+  "banks": 157
+ },
+ "christmas-island": {
+  "cc": "CX",
+  "name": "Christmas Island",
+  "banks": 0
+ },
+ "cocos-keeling-islands": {
+  "cc": "CC",
+  "name": "Cocos (Keeling) Islands",
+  "banks": 0
+ },
+ "colombia": {
+  "cc": "CO",
+  "name": "Colombia",
+  "banks": 158
+ },
+ "comoros": {
+  "cc": "KM",
+  "name": "Comoros",
+  "banks": 6
+ },
+ "congo": {
+  "cc": "CG",
+  "name": "Congo",
+  "banks": 13
+ },
+ "cook-islands": {
+  "cc": "CK",
+  "name": "Cook Islands",
+  "banks": 3
+ },
+ "costa-rica": {
+  "cc": "CR",
+  "name": "Costa Rica",
+  "banks": 129
+ },
+ "cote-d-ivoire": {
+  "cc": "CI",
+  "name": "Côte d'Ivoire",
+  "banks": 40
+ },
+ "credit-card": {
+  "cc": "",
+  "name": "",
+  "banks": 0
+ },
+ "croatia": {
+  "cc": "HR",
+  "name": "Croatia",
+  "banks": 64
+ },
+ "cuba": {
+  "cc": "CU",
+  "name": "Cuba",
+  "banks": 0
+ },
+ "curacao": {
+  "cc": "CW",
+  "name": "",
+  "banks": 39
+ },
+ "cyprus": {
+  "cc": "CY",
+  "name": "Cyprus",
+  "banks": 85
+ },
+ "czech-republic": {
+  "cc": "CZ",
+  "name": "Czech Republic",
+  "banks": 117
+ },
+ "debit-card": {
+  "cc": "",
+  "name": "",
+  "banks": 0
+ },
+ "democratic-republic-of-the-congo": {
+  "cc": "CD",
+  "name": "Democratic Republic of the Congo",
+  "banks": 30
+ },
+ "denmark": {
+  "cc": "DK",
+  "name": "Denmark",
+  "banks": 200
+ },
+ "djibouti": {
+  "cc": "DJ",
+  "name": "Djibouti",
+  "banks": 6
+ },
+ "dominica": {
+  "cc": "DM",
+  "name": "Dominica",
+  "banks": 11
+ },
+ "dominican-republic": {
+  "cc": "DO",
+  "name": "Dominican Republic",
+  "banks": 131
+ },
+ "ecuador": {
+  "cc": "EC",
+  "name": "Ecuador",
+  "banks": 84
+ },
+ "egypt": {
+  "cc": "EG",
+  "name": "Egypt",
+  "banks": 115
+ },
+ "el-salvador": {
+  "cc": "SV",
+  "name": "El Salvador",
+  "banks": 70
+ },
+ "equatorial-guinea": {
+  "cc": "GQ",
+  "name": "Equatorial Guinea",
+  "banks": 10
+ },
+ "eritrea": {
+  "cc": "ER",
+  "name": "Eritrea",
+  "banks": 0
+ },
+ "estonia": {
+  "cc": "EE",
+  "name": "Estonia",
+  "banks": 62
+ },
+ "ethiopia": {
+  "cc": "ET",
+  "name": "Ethiopia",
+  "banks": 8
+ },
+ "european-union": {
+  "cc": "EU",
+  "name": "",
+  "banks": 1
+ },
+ "falkland-islands": {
+  "cc": "FK",
+  "name": "Falkland Islands",
+  "banks": 0
+ },
+ "faroe-islands": {
+  "cc": "FO",
+  "name": "Faroe Islands",
+  "banks": 0
+ },
+ "fiji": {
+  "cc": "FJ",
+  "name": "Fiji",
+  "banks": 10
+ },
+ "finland": {
+  "cc": "FI",
+  "name": "Finland",
+  "banks": 106
+ },
+ "france": {
+  "cc": "FR",
+  "name": "France",
+  "banks": 200
+ },
+ "french-guiana": {
+  "cc": "GF",
+  "name": "French Guiana",
+  "banks": 0
+ },
+ "french-polynesia": {
+  "cc": "PF",
+  "name": "French Polynesia",
+  "banks": 0
+ },
+ "french-southern-territories": {
+  "cc": "TF",
+  "name": "French Southern Territories",
+  "banks": 0
+ },
+ "gabon": {
+  "cc": "GA",
+  "name": "Gabon",
+  "banks": 15
+ },
+ "gambia": {
+  "cc": "GM",
+  "name": "Gambia",
+  "banks": 9
+ },
+ "gaza-strip": {
+  "cc": "GZ",
+  "name": "Gaza Strip",
+  "banks": 0
+ },
+ "georgia": {
+  "cc": "GE",
+  "name": "Georgia",
+  "banks": 63
+ },
+ "germany": {
+  "cc": "DE",
+  "name": "Germany",
+  "banks": 200
+ },
+ "ghana": {
+  "cc": "GH",
+  "name": "Ghana",
+  "banks": 65
+ },
+ "gibraltar": {
+  "cc": "GI",
+  "name": "Gibraltar",
+  "banks": 13
+ },
+ "greece": {
+  "cc": "GR",
+  "name": "Greece",
+  "banks": 113
+ },
+ "greenland": {
+  "cc": "GL",
+  "name": "Greenland",
+  "banks": 0
+ },
+ "grenada": {
+  "cc": "GD",
+  "name": "Grenada",
+  "banks": 11
+ },
+ "guadeloupe": {
+  "cc": "GP",
+  "name": "Guadeloupe",
+  "banks": 0
+ },
+ "guam": {
+  "cc": "GU",
+  "name": "Guam",
+  "banks": 8
+ },
+ "guatemala": {
+  "cc": "GT",
+  "name": "Guatemala",
+  "banks": 125
+ },
+ "guernsey": {
+  "cc": "GG",
+  "name": "Guernsey",
+  "banks": 1
+ },
+ "guinea": {
+  "cc": "GN",
+  "name": "Guinea",
+  "banks": 12
+ },
+ "guinea-bissau": {
+  "cc": "GW",
+  "name": "Guinea-Bissau",
+  "banks": 5
+ },
+ "guyana": {
+  "cc": "GY",
+  "name": "Guyana",
+  "banks": 8
+ },
+ "haiti": {
+  "cc": "HT",
+  "name": "Haiti",
+  "banks": 14
+ },
+ "heard-and-mcdonald-islands": {
+  "cc": "HM",
+  "name": "Heard and McDonald Islands",
+  "banks": 0
+ },
+ "honduras": {
+  "cc": "HN",
+  "name": "Honduras",
+  "banks": 65
+ },
+ "hong-kong": {
+  "cc": "HK",
+  "name": "Hong Kong",
+  "banks": 200
+ },
+ "hungary": {
+  "cc": "HU",
+  "name": "Hungary",
+  "banks": 144
+ },
+ "iceland": {
+  "cc": "IS",
+  "name": "Iceland",
+  "banks": 53
+ },
+ "india": {
+  "cc": "IN",
+  "name": "India",
+  "banks": 200
+ },
+ "indonesia": {
+  "cc": "ID",
+  "name": "Indonesia",
+  "banks": 151
+ },
+ "iran": {
+  "cc": "IR",
+  "name": "Iran",
+  "banks": 4
+ },
+ "iraq": {
+  "cc": "IQ",
+  "name": "Iraq",
+  "banks": 53
+ },
+ "ireland": {
+  "cc": "IE",
+  "name": "Ireland",
+  "banks": 138
+ },
+ "isle-of-man": {
+  "cc": "IM",
+  "name": "Isle of Man",
+  "banks": 0
+ },
+ "israel": {
+  "cc": "IL",
+  "name": "Israel",
+  "banks": 50
+ },
+ "italy": {
+  "cc": "IT",
+  "name": "Italy",
+  "banks": 200
+ },
+ "jamaica": {
+  "cc": "JM",
+  "name": "Jamaica",
+  "banks": 31
+ },
+ "japan": {
+  "cc": "JP",
+  "name": "Japan",
+  "banks": 200
+ },
+ "jersey": {
+  "cc": "JE",
+  "name": "Jersey",
+  "banks": 1
+ },
+ "jordan": {
+  "cc": "JO",
+  "name": "Jordan",
+  "banks": 87
+ },
+ "kazakhstan": {
+  "cc": "KZ",
+  "name": "Kazakhstan",
+  "banks": 116
+ },
+ "kenya": {
+  "cc": "KE",
+  "name": "Kenya",
+  "banks": 97
+ },
+ "kiribati": {
+  "cc": "KI",
+  "name": "Kiribati",
+  "banks": 1
+ },
+ "kosovo": {
+  "cc": "XK",
+  "name": "Kosovo",
+  "banks": 0
+ },
+ "kuwait": {
+  "cc": "KW",
+  "name": "Kuwait",
+  "banks": 74
+ },
+ "kyrgyzstan": {
+  "cc": "KG",
+  "name": "Kyrgyzstan",
+  "banks": 29
+ },
+ "lao-people-s-democratic-republic": {
+  "cc": "LA",
+  "name": "Lao People's Democratic Republic",
+  "banks": 22
+ },
+ "latvia": {
+  "cc": "LV",
+  "name": "Latvia",
+  "banks": 99
+ },
+ "lebanon": {
+  "cc": "LB",
+  "name": "Lebanon",
+  "banks": 116
+ },
+ "lesotho": {
+  "cc": "LS",
+  "name": "Lesotho",
+  "banks": 5
+ },
+ "liberia": {
+  "cc": "LR",
+  "name": "Liberia",
+  "banks": 7
+ },
+ "libya": {
+  "cc": "LY",
+  "name": "Libya",
+  "banks": 34
+ },
+ "liechtenstein": {
+  "cc": "LI",
+  "name": "Liechtenstein",
+  "banks": 19
+ },
+ "lithuania": {
+  "cc": "LT",
+  "name": "Lithuania",
+  "banks": 73
+ },
+ "luxembourg": {
+  "cc": "LU",
+  "name": "Luxembourg",
+  "banks": 65
+ },
+ "macau": {
+  "cc": "MO",
+  "name": "Macau",
+  "banks": 47
+ },
+ "macedonia": {
+  "cc": "MK",
+  "name": "Macedonia",
+  "banks": 32
+ },
+ "madagascar": {
+  "cc": "MG",
+  "name": "Madagascar",
+  "banks": 11
+ },
+ "malawi": {
+  "cc": "MW",
+  "name": "Malawi",
+  "banks": 17
+ },
+ "malaysia": {
+  "cc": "MY",
+  "name": "Malaysia",
+  "banks": 161
+ },
+ "maldives": {
+  "cc": "MV",
+  "name": "Maldives",
+  "banks": 7
+ },
+ "mali": {
+  "cc": "ML",
+  "name": "Mali",
+  "banks": 16
+ },
+ "malta": {
+  "cc": "MT",
+  "name": "Malta",
+  "banks": 47
+ },
+ "marshall-islands": {
+  "cc": "MH",
+  "name": "Marshall Islands",
+  "banks": 1
+ },
+ "martinique": {
+  "cc": "MQ",
+  "name": "Martinique",
+  "banks": 1
+ },
+ "mauritania": {
+  "cc": "MR",
+  "name": "Mauritania",
+  "banks": 13
+ },
+ "mauritius": {
+  "cc": "MU",
+  "name": "Mauritius",
+  "banks": 43
+ },
+ "mayotte": {
+  "cc": "YT",
+  "name": "Mayotte",
+  "banks": 0
+ },
+ "mexico": {
+  "cc": "MX",
+  "name": "Mexico",
+  "banks": 200
+ },
+ "micronesia": {
+  "cc": "FM",
+  "name": "Micronesia",
+  "banks": 1
+ },
+ "moldova": {
+  "cc": "MD",
+  "name": "Moldova",
+  "banks": 37
+ },
+ "monaco": {
+  "cc": "MC",
+  "name": "Monaco",
+  "banks": 7
+ },
+ "mongolia": {
+  "cc": "MN",
+  "name": "Mongolia",
+  "banks": 23
+ },
+ "montenegro": {
+  "cc": "ME",
+  "name": "Montenegro",
+  "banks": 38
+ },
+ "montserrat": {
+  "cc": "MS",
+  "name": "Montserrat",
+  "banks": 2
+ },
+ "morocco": {
+  "cc": "MA",
+  "name": "Morocco",
+  "banks": 43
+ },
+ "mozambique": {
+  "cc": "MZ",
+  "name": "Mozambique",
+  "banks": 27
+ },
+ "myanmar": {
+  "cc": "MM",
+  "name": "Myanmar",
+  "banks": 20
+ },
+ "namibia": {
+  "cc": "NA",
+  "name": "Namibia",
+  "banks": 13
+ },
+ "nauru": {
+  "cc": "NR",
+  "name": "Nauru",
+  "banks": 0
+ },
+ "nepal": {
+  "cc": "NP",
+  "name": "Nepal",
+  "banks": 49
+ },
+ "netherlands-antille": {
+  "cc": "AN",
+  "name": "Netherlands Antilles",
+  "banks": 0
+ },
+ "new-caledonia": {
+  "cc": "NC",
+  "name": "New Caledonia",
+  "banks": 0
+ },
+ "new-zealand": {
+  "cc": "NZ",
+  "name": "New Zealand",
+  "banks": 65
+ },
+ "nicaragua": {
+  "cc": "NI",
+  "name": "Nicaragua",
+  "banks": 46
+ },
+ "niger": {
+  "cc": "NE",
+  "name": "Niger",
+  "banks": 13
+ },
+ "nigeria": {
+  "cc": "NG",
+  "name": "Nigeria",
+  "banks": 87
+ },
+ "niue": {
+  "cc": "NU",
+  "name": "Niue",
+  "banks": 1
+ },
+ "norfolk-island": {
+  "cc": "NF",
+  "name": "Norfolk Island",
+  "banks": 0
+ },
+ "north-korea": {
+  "cc": "KP",
+  "name": "North Korea",
+  "banks": 4
+ },
+ "northern-mariana-islands": {
+  "cc": "MP",
+  "name": "Northern Mariana Islands",
+  "banks": 1
+ },
+ "norway": {
+  "cc": "NO",
+  "name": "Norway",
+  "banks": 121
+ },
+ "oman": {
+  "cc": "OM",
+  "name": "Oman",
+  "banks": 43
+ },
+ "pakistan": {
+  "cc": "PK",
+  "name": "Pakistan",
+  "banks": 70
+ },
+ "palau": {
+  "cc": "PW",
+  "name": "Palau",
+  "banks": 1
+ },
+ "palestinian-territory": {
+  "cc": "PS",
+  "name": "Palestinian Territory",
+  "banks": 25
+ },
+ "panama": {
+  "cc": "PA",
+  "name": "Panama",
+  "banks": 143
+ },
+ "papua-new-guinea": {
+  "cc": "PG",
+  "name": "Papua New Guinea",
+  "banks": 9
+ },
+ "paraguay": {
+  "cc": "PY",
+  "name": "Paraguay",
+  "banks": 71
+ },
+ "peru": {
+  "cc": "PE",
+  "name": "Peru",
+  "banks": 111
+ },
+ "philippines": {
+  "cc": "PH",
+  "name": "Philippines",
+  "banks": 124
+ },
+ "pitcairn": {
+  "cc": "PN",
+  "name": "Pitcairn",
+  "banks": 0
+ },
+ "poland": {
+  "cc": "PL",
+  "name": "Poland",
+  "banks": 200
+ },
+ "portugal": {
+  "cc": "PT",
+  "name": "Portugal",
+  "banks": 127
+ },
+ "puerto-rico": {
+  "cc": "PR",
+  "name": "Puerto Rico",
+  "banks": 92
+ },
+ "qatar": {
+  "cc": "QA",
+  "name": "Qatar",
+  "banks": 60
+ },
+ "reunion": {
+  "cc": "RE",
+  "name": "Reunion",
+  "banks": 0
+ },
+ "romania": {
+  "cc": "RO",
+  "name": "Romania",
+  "banks": 153
+ },
+ "russian-federation": {
+  "cc": "RU",
+  "name": "Russian Federation",
+  "banks": 200
+ },
+ "rwanda": {
+  "cc": "RW",
+  "name": "Rwanda",
+  "banks": 19
+ },
+ "saint-barthelemy": {
+  "cc": "BL",
+  "name": "",
+  "banks": 0
+ },
+ "saint-helena": {
+  "cc": "SH",
+  "name": "Saint Helena",
+  "banks": 0
+ },
+ "saint-kitts-and-nevis": {
+  "cc": "KN",
+  "name": "Saint Kitts and Nevis",
+  "banks": 17
+ },
+ "saint-lucia": {
+  "cc": "LC",
+  "name": "Saint Lucia",
+  "banks": 15
+ },
+ "saint-martin-france": {
+  "cc": "MF",
+  "name": "",
+  "banks": 0
+ },
+ "saint-martin-pays-bas": {
+  "cc": "SX",
+  "name": "",
+  "banks": 6
+ },
+ "saint-vincent-and-the-grenadines": {
+  "cc": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "banks": 14
+ },
+ "samoa": {
+  "cc": "WS",
+  "name": "Samoa",
+  "banks": 4
+ },
+ "san-marino": {
+  "cc": "SM",
+  "name": "San Marino",
+  "banks": 7
+ },
+ "sao-tome-and-principe": {
+  "cc": "ST",
+  "name": "Sao Tome and Principe",
+  "banks": 1
+ },
+ "saudi-arabia": {
+  "cc": "SA",
+  "name": "Saudi Arabia",
+  "banks": 104
+ },
+ "senegal": {
+  "cc": "SN",
+  "name": "Senegal",
+  "banks": 41
+ },
+ "serbia": {
+  "cc": "RS",
+  "name": "Serbia",
+  "banks": 97
+ },
+ "seychelles": {
+  "cc": "SC",
+  "name": "Seychelles",
+  "banks": 17
+ },
+ "sierra-leone": {
+  "cc": "SL",
+  "name": "Sierra Leone",
+  "banks": 14
+ },
+ "singapore": {
+  "cc": "SG",
+  "name": "Singapore",
+  "banks": 149
+ },
+ "slovakia-slovak-republic": {
+  "cc": "SK",
+  "name": "Slovakia (Slovak Republic)",
+  "banks": 84
+ },
+ "slovenia": {
+  "cc": "SI",
+  "name": "Slovenia",
+  "banks": 66
+ },
+ "solomon-islands": {
+  "cc": "SB",
+  "name": "Solomon Islands",
+  "banks": 3
+ },
+ "somalia": {
+  "cc": "SO",
+  "name": "Somalia",
+  "banks": 5
+ },
+ "south-africa": {
+  "cc": "ZA",
+  "name": "South Africa",
+  "banks": 123
+ },
+ "south-georgia-and-the-south-sandwich-islands": {
+  "cc": "GS",
+  "name": "South Georgia and the South Sandwich Islands",
+  "banks": 0
+ },
+ "south-korea": {
+  "cc": "KR",
+  "name": "South Korea",
+  "banks": 122
+ },
+ "south-sudan": {
+  "cc": "SS",
+  "name": "",
+  "banks": 3
+ },
+ "spain": {
+  "cc": "ES",
+  "name": "Spain",
+  "banks": 200
+ },
+ "sri-lanka": {
+  "cc": "LK",
+  "name": "Sri Lanka",
+  "banks": 53
+ },
+ "st-pierre-and-miquelon": {
+  "cc": "PM",
+  "name": "St. Pierre and Miquelon",
+  "banks": 0
+ },
+ "sudan": {
+  "cc": "SD",
+  "name": "Sudan",
+  "banks": 4
+ },
+ "suriname": {
+  "cc": "SR",
+  "name": "Suriname",
+  "banks": 7
+ },
+ "svalbard-and-jan-mayen-islands": {
+  "cc": "SJ",
+  "name": "Svalbard and Jan Mayen Islands",
+  "banks": 0
+ },
+ "swaziland": {
+  "cc": "SZ",
+  "name": "Swaziland",
+  "banks": 4
+ },
+ "sweden": {
+  "cc": "SE",
+  "name": "Sweden",
+  "banks": 135
+ },
+ "switzerland": {
+  "cc": "CH",
+  "name": "Switzerland",
+  "banks": 141
+ },
+ "syria": {
+  "cc": "SY",
+  "name": "Syria",
+  "banks": 6
+ },
+ "taiwan": {
+  "cc": "TW",
+  "name": "Taiwan",
+  "banks": 152
+ },
+ "tajikistan": {
+  "cc": "TJ",
+  "name": "Tajikistan",
+  "banks": 18
+ },
+ "tanzania": {
+  "cc": "TZ",
+  "name": "Tanzania",
+  "banks": 52
+ },
+ "thailand": {
+  "cc": "TH",
+  "name": "Thailand",
+  "banks": 135
+ },
+ "the-netherlands": {
+  "cc": "NL",
+  "name": "The Netherlands",
+  "banks": 127
+ },
+ "timor-leste": {
+  "cc": "TL",
+  "name": "Timor-Leste",
+  "banks": 1
+ },
+ "togo": {
+  "cc": "TG",
+  "name": "Togo",
+  "banks": 13
+ },
+ "tokelau": {
+  "cc": "TK",
+  "name": "Tokelau",
+  "banks": 0
+ },
+ "tonga": {
+  "cc": "TO",
+  "name": "Tonga",
+  "banks": 4
+ },
+ "tunisia": {
+  "cc": "TN",
+  "name": "Tunisia",
+  "banks": 47
+ },
+ "turkey": {
+  "cc": "TR",
+  "name": "Turkey",
+  "banks": 152
+ },
+ "turkmenistan": {
+  "cc": "TM",
+  "name": "Turkmenistan",
+  "banks": 5
+ },
+ "turks-and-caicos-islands": {
+  "cc": "TC",
+  "name": "Turks and Caicos Islands",
+  "banks": 19
+ },
+ "tuvalu": {
+  "cc": "TV",
+  "name": "Tuvalu",
+  "banks": 0
+ },
+ "uganda": {
+  "cc": "UG",
+  "name": "Uganda",
+  "banks": 31
+ },
+ "ukraine": {
+  "cc": "UA",
+  "name": "Ukraine",
+  "banks": 200
+ },
+ "united-arab-emirates": {
+  "cc": "AE",
+  "name": "United Arab Emirates",
+  "banks": 200
+ },
+ "united-kingdom": {
+  "cc": "GB",
+  "name": "United Kingdom",
+  "banks": 200
+ },
+ "united-states": {
+  "cc": "US",
+  "name": "United States",
+  "banks": 200
+ },
+ "united-states-minor-outlying-islands": {
+  "cc": "UM",
+  "name": "",
+  "banks": 1
+ },
+ "uruguay": {
+  "cc": "UY",
+  "name": "Uruguay",
+  "banks": 79
+ },
+ "uzbekistan": {
+  "cc": "UZ",
+  "name": "Uzbekistan",
+  "banks": 52
+ },
+ "vanuatu": {
+  "cc": "VU",
+  "name": "Vanuatu",
+  "banks": 5
+ },
+ "vatican": {
+  "cc": "VA",
+  "name": "Vatican",
+  "banks": 1
+ },
+ "venezuela": {
+  "cc": "VE",
+  "name": "Venezuela",
+  "banks": 120
+ },
+ "vietnam": {
+  "cc": "VN",
+  "name": "Vietnam",
+  "banks": 167
+ },
+ "virgin-islands-british": {
+  "cc": "VG",
+  "name": "Virgin Islands (British)",
+  "banks": 10
+ },
+ "virgin-islands-u-s": {
+  "cc": "VI",
+  "name": "Virgin Islands (U.S.)",
+  "banks": 15
+ },
+ "wallis-and-futuna-islands": {
+  "cc": "WF",
+  "name": "Wallis and Futuna Islands",
+  "banks": 0
+ },
+ "western-sahara": {
+  "cc": "EH",
+  "name": "Western Sahara",
+  "banks": 0
+ },
+ "yemen": {
+  "cc": "YE",
+  "name": "Yemen",
+  "banks": 19
+ },
+ "zambia": {
+  "cc": "ZM",
+  "name": "Zambia",
+  "banks": 40
+ },
+ "zimbabwe": {
+  "cc": "ZW",
+  "name": "Zimbabwe",
+  "banks": 37
+ }
+}

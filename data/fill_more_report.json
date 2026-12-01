@@ -1,0 +1,41 @@
+{
+  "total": 724073,
+  "filled": {
+    "currency": 1899,
+    "card_level_from_brand": 5466
+  },
+  "coverage": {
+    "network": {
+      "count": 724073,
+      "percent": 100.0
+    },
+    "card_type": {
+      "count": 721053,
+      "percent": 99.6
+    },
+    "card_level": {
+      "count": 437965,
+      "percent": 60.5
+    },
+    "brand": {
+      "count": 707760,
+      "percent": 97.7
+    },
+    "currency": {
+      "count": 598530,
+      "percent": 82.7
+    },
+    "bank_name": {
+      "count": 489308,
+      "percent": 67.6
+    },
+    "prepaid": {
+      "count": 634198,
+      "percent": 87.6
+    },
+    "commercial": {
+      "count": 326424,
+      "percent": 45.1
+    }
+  }
+}

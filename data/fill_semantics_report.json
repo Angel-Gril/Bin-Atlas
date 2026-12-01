@@ -1,0 +1,22 @@
+{
+  "type_from_debit": 1,
+  "type_from_credit": 0,
+  "type_from_charge": 0,
+  "brand_private_label": 5017,
+  "brand_ebt": 15284,
+  "brand_uatp": 0,
+  "brand_cabal": 13,
+  "brand_maestro": 0,
+  "brand_discover": 0,
+  "brand_rupay": 2337,
+  "brand_laser": 14,
+  "brand_eftpos": 88,
+  "brand_local_brand": 637,
+  "brand_jcb": 0,
+  "brand_diners_club": 0,
+  "remaining_blank_level": 162103,
+  "remaining_blank_bank": 262789,
+  "remaining_blank_country": 126612,
+  "blank_card_type": 2824,
+  "blank_brand": 18293
+}

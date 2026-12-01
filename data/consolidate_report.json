@@ -1,0 +1,58 @@
+{
+  "total": 724073,
+  "filled": {
+    "bank_url": 1073,
+    "bank_phone": 1072,
+    "bank_city": 1069,
+    "bank_name_from_6": 448,
+    "card_level@8": 16,
+    "card_level@6": 118653
+  },
+  "coverage": {
+    "network": {
+      "count": 724073,
+      "percent": 100.0
+    },
+    "card_type": {
+      "count": 721053,
+      "percent": 99.6
+    },
+    "card_level": {
+      "count": 556634,
+      "percent": 76.9
+    },
+    "brand": {
+      "count": 707760,
+      "percent": 97.7
+    },
+    "currency": {
+      "count": 598530,
+      "percent": 82.7
+    },
+    "bank_name": {
+      "count": 489756,
+      "percent": 67.6
+    },
+    "bank_url": {
+      "count": 128940,
+      "percent": 17.8
+    },
+    "bank_phone": {
+      "count": 172373,
+      "percent": 23.8
+    },
+    "bank_city": {
+      "count": 170555,
+      "percent": 23.6
+    },
+    "prepaid": {
+      "count": 634198,
+      "percent": 87.6
+    },
+    "commercial": {
+      "count": 326424,
+      "percent": 45.1
+    }
+  },
+  "inferred_rows": 640416
+}

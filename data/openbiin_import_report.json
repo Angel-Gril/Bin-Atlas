@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/Wayproyect/openbiin",
+  "license": "GPL-3.0",
+  "bin6_groups": 375137,
+  "bin8_groups": 133827,
+  "total_before": 594602,
+  "total_after": 724073,
+  "new_bins": 129471,
+  "conflicting_prefixes_preserved": 476,
+  "policy": "unique values only; conflicts retained in conflicts column",
+  "imported_at": "2026-12-01T23:20:49"
+}

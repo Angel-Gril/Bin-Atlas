@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/nguyenduytan/NDT-BIN-Database",
+  "csv_rows": 458075,
+  "total_before": 209746,
+  "total_after": 594602,
+  "new_bins": 384856,
+  "overlap_rows": 73219,
+  "policy": "existing rows keep values on conflict; NDT fills blanks only",
+  "imported_at": "2026-12-01T21:23:37"
+}

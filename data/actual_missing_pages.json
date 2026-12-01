@@ -1,0 +1,463 @@
+{
+  "countries_checked": 91,
+  "fetch_failures": [],
+  "unique_pages_missing_count": 0,
+  "missing_pages": [],
+  "results": [
+    {
+      "slug": "turkey",
+      "live_unique_links": 134,
+      "missing": []
+    },
+    {
+      "slug": "argentina",
+      "live_unique_links": 184,
+      "missing": []
+    },
+    {
+      "slug": "romania",
+      "live_unique_links": 142,
+      "missing": []
+    },
+    {
+      "slug": "spain",
+      "live_unique_links": 191,
+      "missing": []
+    },
+    {
+      "slug": "brazil",
+      "live_unique_links": 191,
+      "missing": []
+    },
+    {
+      "slug": "colombia",
+      "live_unique_links": 149,
+      "missing": []
+    },
+    {
+      "slug": "guatemala",
+      "live_unique_links": 116,
+      "missing": []
+    },
+    {
+      "slug": "ecuador",
+      "live_unique_links": 75,
+      "missing": []
+    },
+    {
+      "slug": "panama",
+      "live_unique_links": 134,
+      "missing": []
+    },
+    {
+      "slug": "india",
+      "live_unique_links": 192,
+      "missing": []
+    },
+    {
+      "slug": "poland",
+      "live_unique_links": 192,
+      "missing": []
+    },
+    {
+      "slug": "singapore",
+      "live_unique_links": 142,
+      "missing": []
+    },
+    {
+      "slug": "uruguay",
+      "live_unique_links": 72,
+      "missing": []
+    },
+    {
+      "slug": "costa-rica",
+      "live_unique_links": 122,
+      "missing": []
+    },
+    {
+      "slug": "venezuela",
+      "live_unique_links": 113,
+      "missing": []
+    },
+    {
+      "slug": "japan",
+      "live_unique_links": 194,
+      "missing": []
+    },
+    {
+      "slug": "czech-republic",
+      "live_unique_links": 111,
+      "missing": []
+    },
+    {
+      "slug": "portugal",
+      "live_unique_links": 121,
+      "missing": []
+    },
+    {
+      "slug": "indonesia",
+      "live_unique_links": 145,
+      "missing": []
+    },
+    {
+      "slug": "bolivia",
+      "live_unique_links": 29,
+      "missing": []
+    },
+    {
+      "slug": "el-salvador",
+      "live_unique_links": 64,
+      "missing": []
+    },
+    {
+      "slug": "bulgaria",
+      "live_unique_links": 97,
+      "missing": []
+    },
+    {
+      "slug": "peru",
+      "live_unique_links": 106,
+      "missing": []
+    },
+    {
+      "slug": "slovakia-slovak-republic",
+      "live_unique_links": 79,
+      "missing": []
+    },
+    {
+      "slug": "dominican-republic",
+      "live_unique_links": 126,
+      "missing": []
+    },
+    {
+      "slug": "united-kingdom",
+      "live_unique_links": 196,
+      "missing": []
+    },
+    {
+      "slug": "south-korea",
+      "live_unique_links": 118,
+      "missing": []
+    },
+    {
+      "slug": "thailand",
+      "live_unique_links": 131,
+      "missing": []
+    },
+    {
+      "slug": "hong-kong",
+      "live_unique_links": 196,
+      "missing": []
+    },
+    {
+      "slug": "taiwan",
+      "live_unique_links": 148,
+      "missing": []
+    },
+    {
+      "slug": "mexico",
+      "live_unique_links": 196,
+      "missing": []
+    },
+    {
+      "slug": "cambodia",
+      "live_unique_links": 63,
+      "missing": []
+    },
+    {
+      "slug": "china",
+      "live_unique_links": 153,
+      "missing": []
+    },
+    {
+      "slug": "paraguay",
+      "live_unique_links": 67,
+      "missing": []
+    },
+    {
+      "slug": "honduras",
+      "live_unique_links": 61,
+      "missing": []
+    },
+    {
+      "slug": "france",
+      "live_unique_links": 197,
+      "missing": []
+    },
+    {
+      "slug": "hungary",
+      "live_unique_links": 141,
+      "missing": []
+    },
+    {
+      "slug": "the-netherlands",
+      "live_unique_links": 124,
+      "missing": []
+    },
+    {
+      "slug": "egypt",
+      "live_unique_links": 112,
+      "missing": []
+    },
+    {
+      "slug": "israel",
+      "live_unique_links": 47,
+      "missing": []
+    },
+    {
+      "slug": "moldova",
+      "live_unique_links": 34,
+      "missing": []
+    },
+    {
+      "slug": "albania",
+      "live_unique_links": 21,
+      "missing": []
+    },
+    {
+      "slug": "bahamas",
+      "live_unique_links": 32,
+      "missing": []
+    },
+    {
+      "slug": "united-states",
+      "live_unique_links": 198,
+      "missing": []
+    },
+    {
+      "slug": "germany",
+      "live_unique_links": 198,
+      "missing": []
+    },
+    {
+      "slug": "united-arab-emirates",
+      "live_unique_links": 198,
+      "missing": []
+    },
+    {
+      "slug": "belgium",
+      "live_unique_links": 137,
+      "missing": []
+    },
+    {
+      "slug": "ukraine",
+      "live_unique_links": 198,
+      "missing": []
+    },
+    {
+      "slug": "switzerland",
+      "live_unique_links": 139,
+      "missing": []
+    },
+    {
+      "slug": "australia",
+      "live_unique_links": 198,
+      "missing": []
+    },
+    {
+      "slug": "greece",
+      "live_unique_links": 111,
+      "missing": []
+    },
+    {
+      "slug": "bangladesh",
+      "live_unique_links": 97,
+      "missing": []
+    },
+    {
+      "slug": "morocco",
+      "live_unique_links": 41,
+      "missing": []
+    },
+    {
+      "slug": "belarus",
+      "live_unique_links": 110,
+      "missing": []
+    },
+    {
+      "slug": "cape-verde",
+      "live_unique_links": 11,
+      "missing": []
+    },
+    {
+      "slug": "serbia",
+      "live_unique_links": 95,
+      "missing": []
+    },
+    {
+      "slug": "chile",
+      "live_unique_links": 83,
+      "missing": []
+    },
+    {
+      "slug": "kuwait",
+      "live_unique_links": 72,
+      "missing": []
+    },
+    {
+      "slug": "aruba",
+      "live_unique_links": 12,
+      "missing": []
+    },
+    {
+      "slug": "cyprus",
+      "live_unique_links": 83,
+      "missing": []
+    },
+    {
+      "slug": "andorra",
+      "live_unique_links": 15,
+      "missing": []
+    },
+    {
+      "slug": "macau",
+      "live_unique_links": 45,
+      "missing": []
+    },
+    {
+      "slug": "armenia",
+      "live_unique_links": 32,
+      "missing": []
+    },
+    {
+      "slug": "curacao",
+      "live_unique_links": 37,
+      "missing": []
+    },
+    {
+      "slug": "kazakhstan",
+      "live_unique_links": 114,
+      "missing": []
+    },
+    {
+      "slug": "haiti",
+      "live_unique_links": 12,
+      "missing": []
+    },
+    {
+      "slug": "italy",
+      "live_unique_links": 199,
+      "missing": []
+    },
+    {
+      "slug": "denmark",
+      "live_unique_links": 199,
+      "missing": []
+    },
+    {
+      "slug": "nigeria",
+      "live_unique_links": 86,
+      "missing": []
+    },
+    {
+      "slug": "vietnam",
+      "live_unique_links": 166,
+      "missing": []
+    },
+    {
+      "slug": "kenya",
+      "live_unique_links": 96,
+      "missing": []
+    },
+    {
+      "slug": "new-zealand",
+      "live_unique_links": 64,
+      "missing": []
+    },
+    {
+      "slug": "angola",
+      "live_unique_links": 30,
+      "missing": []
+    },
+    {
+      "slug": "luxembourg",
+      "live_unique_links": 64,
+      "missing": []
+    },
+    {
+      "slug": "puerto-rico",
+      "live_unique_links": 91,
+      "missing": []
+    },
+    {
+      "slug": "lao-people-s-democratic-republic",
+      "live_unique_links": 21,
+      "missing": []
+    },
+    {
+      "slug": "palestinian-territory",
+      "live_unique_links": 24,
+      "missing": []
+    },
+    {
+      "slug": "tanzania",
+      "live_unique_links": 51,
+      "missing": []
+    },
+    {
+      "slug": "qatar",
+      "live_unique_links": 59,
+      "missing": []
+    },
+    {
+      "slug": "lebanon",
+      "live_unique_links": 115,
+      "missing": []
+    },
+    {
+      "slug": "mali",
+      "live_unique_links": 15,
+      "missing": []
+    },
+    {
+      "slug": "nicaragua",
+      "live_unique_links": 45,
+      "missing": []
+    },
+    {
+      "slug": "uganda",
+      "live_unique_links": 30,
+      "missing": []
+    },
+    {
+      "slug": "maldives",
+      "live_unique_links": 6,
+      "missing": []
+    },
+    {
+      "slug": "nepal",
+      "live_unique_links": 48,
+      "missing": []
+    },
+    {
+      "slug": "iraq",
+      "live_unique_links": 52,
+      "missing": []
+    },
+    {
+      "slug": "dominica",
+      "live_unique_links": 10,
+      "missing": []
+    },
+    {
+      "slug": "saint-kitts-and-nevis",
+      "live_unique_links": 16,
+      "missing": []
+    },
+    {
+      "slug": "saint-lucia",
+      "live_unique_links": 14,
+      "missing": []
+    },
+    {
+      "slug": "antigua-and-barbuda",
+      "live_unique_links": 34,
+      "missing": []
+    },
+    {
+      "slug": "botswana",
+      "live_unique_links": 25,
+      "missing": []
+    }
+  ]
+}

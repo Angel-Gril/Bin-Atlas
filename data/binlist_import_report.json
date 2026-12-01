@@ -1,0 +1,1614 @@
+{
+  "source": "https://github.com/binlist/data/blob/master/ranges.csv",
+  "csv_records": 5805,
+  "expanded_prefixes": 6802,
+  "new_prefixes": 0,
+  "total_before": 180211,
+  "total_after": 180211,
+  "conflicts_kept_existing": 635,
+  "conflict_samples": [
+    {
+      "bin": "376074",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Anz - Australia And New Zealand Banking Group",
+        "AU",
+        "credit"
+      ],
+      "official": [
+        "AMERICAN EXPRESS",
+        "AU",
+        "credit"
+      ]
+    },
+    {
+      "bin": "401684",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Safra S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "SAFRA",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "402310",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Cathay United Bank",
+        "TW",
+        "credit"
+      ],
+      "official": [
+        "CATHAY UNITED",
+        "TW",
+        "credit"
+      ]
+    },
+    {
+      "bin": "402360",
+      "fields": [
+        "bank_name",
+        "card_type"
+      ],
+      "existing": [
+        "Postepay S.p.a.",
+        "IT",
+        "charge"
+      ],
+      "official": [
+        "POSTE ITALIANE S.P.A. (BANCA POSTA)",
+        "IT",
+        "debit"
+      ]
+    },
+    {
+      "bin": "402367",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hana Card",
+        "KR",
+        "debit"
+      ],
+      "official": [
+        "HANA",
+        "KR",
+        "debit"
+      ]
+    },
+    {
+      "bin": "402918",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Tarjeta Naranja S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "GALICIA",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "403225",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Itau Unibanco Holding S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "CITIBANK",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "403247",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Itau Unibanco Holding S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "403254",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Itau Unibanco Holding S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "CREDICARD",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "405071",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander Argentina S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER RIO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "405771",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "UNITED OVERSEAS BANK (MALAYSIA) BHD",
+        "MY",
+        "credit"
+      ],
+      "official": [
+        "CITIBANK",
+        "MY",
+        "credit"
+      ]
+    },
+    {
+      "bin": "407303",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "407505",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Itau Unibanco Holding S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "408244",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Nacional De Mexico, S.a. - Aeromexico",
+        "MX",
+        "credit"
+      ],
+      "official": [
+        "BANAMEX",
+        "MX",
+        "credit"
+      ]
+    },
+    {
+      "bin": "409308",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "409666",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "中国银行 BOC",
+        "CN",
+        "credit"
+      ],
+      "official": [
+        "BANK OF CHINA",
+        "CN",
+        "credit"
+      ]
+    },
+    {
+      "bin": "409675",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pt Bank Hsbc Indonesia",
+        "ID",
+        "credit"
+      ],
+      "official": [
+        "HSBC",
+        "ID",
+        "credit"
+      ]
+    },
+    {
+      "bin": "409851",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bbva Mexico S.a.",
+        "MX",
+        "debit"
+      ],
+      "official": [
+        "BBVA BANCOMER",
+        "MX",
+        "debit"
+      ]
+    },
+    {
+      "bin": "409912",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Ganadero, S.a.",
+        "BO",
+        "credit"
+      ],
+      "official": [
+        "GANADERO",
+        "BO",
+        "credit"
+      ]
+    },
+    {
+      "bin": "410180",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bbva Mexico S.a.",
+        "MX",
+        "credit"
+      ],
+      "official": [
+        "BBVA BANCOMER",
+        "MX",
+        "credit"
+      ]
+    },
+    {
+      "bin": "410181",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bbva Mexico S.a.",
+        "MX",
+        "credit"
+      ],
+      "official": [
+        "BBVA BANCOMER",
+        "MX",
+        "credit"
+      ]
+    },
+    {
+      "bin": "410368",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bawag P.s.k. Bank Fuer Arbeit Und Wirtschaft Und Osterreichische Postsparkasse A",
+        "AT",
+        "credit"
+      ],
+      "official": [
+        "RAIFFEISENBANK",
+        "AT",
+        "credit"
+      ]
+    },
+    {
+      "bin": "410651",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Sparebank 1 Betaling As",
+        "NO",
+        "debit"
+      ],
+      "official": [
+        "SPAREBANK 1",
+        "NO",
+        "debit"
+      ]
+    },
+    {
+      "bin": "410852",
+      "fields": [
+        "country_code",
+        "card_type"
+      ],
+      "existing": [
+        "Dbs Bank India Ltd",
+        "IN",
+        "charge"
+      ],
+      "official": [
+        "",
+        "MX",
+        "credit"
+      ]
+    },
+    {
+      "bin": "410863",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "412752",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Firstrand Bank Limited",
+        "ZA",
+        "debit"
+      ],
+      "official": [
+        "FIRST NATIONAL",
+        "ZA",
+        "debit"
+      ]
+    },
+    {
+      "bin": "413332",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Police Bank Ltd",
+        "AU",
+        "credit"
+      ],
+      "official": [
+        "POLICE",
+        "AU",
+        "credit"
+      ]
+    },
+    {
+      "bin": "413718",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pt Bank Mandiri (persero) Tbk",
+        "ID",
+        "credit"
+      ],
+      "official": [
+        "MANDIRI",
+        "ID",
+        "credit"
+      ]
+    },
+    {
+      "bin": "413719",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pt Bank Mandiri (persero) Tbk",
+        "ID",
+        "credit"
+      ],
+      "official": [
+        "MANDIRI",
+        "ID",
+        "credit"
+      ]
+    },
+    {
+      "bin": "414049",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banca Transilvania S.a.",
+        "RO",
+        "debit"
+      ],
+      "official": [
+        "BANCA TRANSILVANIA",
+        "RO",
+        "debit"
+      ]
+    },
+    {
+      "bin": "414737",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "415932",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bnp Paribas",
+        "DE",
+        "debit"
+      ],
+      "official": [
+        "CORTAL CONSORS",
+        "DE",
+        "debit"
+      ]
+    },
+    {
+      "bin": "416081",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Caixabank S.a.",
+        "ES",
+        "debit"
+      ],
+      "official": [
+        "LA CAIXA",
+        "ES",
+        "debit"
+      ]
+    },
+    {
+      "bin": "419189",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Itau Corpbanca",
+        "CL",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "CL",
+        "credit"
+      ]
+    },
+    {
+      "bin": "422004",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Itaucard, S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "422005",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Itaucard, S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "422006",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Financeira Itau Cbd S.a. Credito Financiamento E Investiment",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "ITAU",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "422184",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hsbc Bank Bermuda Limited",
+        "BM",
+        "debit"
+      ],
+      "official": [
+        "HSBC",
+        "BM",
+        "debit"
+      ]
+    },
+    {
+      "bin": "423953",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "St George Bank",
+        "AU",
+        "debit"
+      ],
+      "official": [
+        "ST. GEORGE BANK LIMITED",
+        "AU",
+        "debit"
+      ]
+    },
+    {
+      "bin": "426012",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hsbc Mexico S.a., Institucion De Banca Multiple, Grupo Financiero Hsbc",
+        "MX",
+        "credit"
+      ],
+      "official": [
+        "HSBC",
+        "MX",
+        "credit"
+      ]
+    },
+    {
+      "bin": "426241",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "INDIAN OVERSEAS BANK",
+        "IN",
+        "credit"
+      ],
+      "official": [
+        "INDIAN OVERSEAS",
+        "IN",
+        "credit"
+      ]
+    },
+    {
+      "bin": "426451",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "426452",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "428258",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Solaris Se",
+        "DE",
+        "credit"
+      ],
+      "official": [
+        "LANDESBANK BERLIN",
+        "DE",
+        "credit"
+      ]
+    },
+    {
+      "bin": "428259",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Solaris Se",
+        "DE",
+        "credit"
+      ],
+      "official": [
+        "LANDESBANK BERLIN",
+        "DE",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430496",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Hipotecario S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "BANCO HIPOTECARIO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430497",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Hipotecario S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "HIPOTECARIO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430535",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Do Estado Do Rio Grande Do Sul S/a",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "BANRISUL",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430679",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pentagon Federal Credit Union",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "PENFED",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430951",
+      "fields": [
+        "country_code"
+      ],
+      "existing": [
+        "Mashreqbank",
+        "AE",
+        "credit"
+      ],
+      "official": [
+        "",
+        "JM",
+        "credit"
+      ]
+    },
+    {
+      "bin": "430981",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pt. Anz Panin Bank",
+        "ID",
+        "credit"
+      ],
+      "official": [
+        "PT ANZ PANIN BANK",
+        "ID",
+        "credit"
+      ]
+    },
+    {
+      "bin": "431067",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Taishin International Bank",
+        "TW",
+        "credit"
+      ],
+      "official": [
+        "TAISHIN",
+        "TW",
+        "credit"
+      ]
+    },
+    {
+      "bin": "431303",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "431307",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "431308",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of America - Consumer Credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "BANK OF AMERICA",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "432204",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "UNITED OVERSEAS BANK (MALAYSIA) BHD",
+        "MY",
+        "credit"
+      ],
+      "official": [
+        "CITIBANK",
+        "MY",
+        "credit"
+      ]
+    },
+    {
+      "bin": "432206",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "UNITED OVERSEAS BANK (MALAYSIA) BHD",
+        "MY",
+        "credit"
+      ],
+      "official": [
+        "CITIBANK",
+        "MY",
+        "credit"
+      ]
+    },
+    {
+      "bin": "432207",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "UNITED OVERSEAS BANK (MALAYSIA) BHD",
+        "MY",
+        "credit"
+      ],
+      "official": [
+        "CITIBANK",
+        "MY",
+        "credit"
+      ]
+    },
+    {
+      "bin": "432238",
+      "fields": [
+        "card_type"
+      ],
+      "existing": [
+        "NATIONAL BANK OF ABODHABI",
+        "AE",
+        "charge"
+      ],
+      "official": [
+        "NATIONAL BANK OF ABODHABI",
+        "AE",
+        "debit"
+      ]
+    },
+    {
+      "bin": "434675",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hua Nan Commercial Bank, Ltd.",
+        "TW",
+        "debit"
+      ],
+      "official": [
+        "HUA NAN",
+        "TW",
+        "debit"
+      ]
+    },
+    {
+      "bin": "434691",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "China Citic Bank International Limited",
+        "HK",
+        "credit"
+      ],
+      "official": [
+        "CHINA CITIC BANK INTERNATIONAL",
+        "HK",
+        "credit"
+      ]
+    },
+    {
+      "bin": "434769",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Jpmorgan Chase Bank N.a. - Debit",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "CHASE",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "436303",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hdfc Bank Limited",
+        "IN",
+        "debit"
+      ],
+      "official": [
+        "HDFC",
+        "IN",
+        "debit"
+      ]
+    },
+    {
+      "bin": "436748",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "中国建设银行 CCB",
+        "CN",
+        "credit"
+      ],
+      "official": [
+        "CHINA CONSTRUCTION",
+        "CN",
+        "credit"
+      ]
+    },
+    {
+      "bin": "437711",
+      "fields": [
+        "card_type"
+      ],
+      "existing": [
+        "Gulf Bank Algeria",
+        "DZ",
+        "charge"
+      ],
+      "official": [
+        "GULF BANK ALGERIA",
+        "DZ",
+        "debit"
+      ]
+    },
+    {
+      "bin": "438030",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Bradesco, S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "BANCO BRADESCO S.A.",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "439225",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "招商银行 CMB",
+        "CN",
+        "credit"
+      ],
+      "official": [
+        "CHINA MERCHANTS BANK",
+        "CN",
+        "credit"
+      ]
+    },
+    {
+      "bin": "439818",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco De La Provincia De Buenos Aires",
+        "AR",
+        "debit"
+      ],
+      "official": [
+        "BANCO PROVINCIA",
+        "AR",
+        "debit"
+      ]
+    },
+    {
+      "bin": "440752",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Ceskoslovenska Obchodni Banka, A.s.",
+        "CZ",
+        "debit"
+      ],
+      "official": [
+        "CSOB",
+        "CZ",
+        "debit"
+      ]
+    },
+    {
+      "bin": "441103",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Jpmorgan Chase Bank N.a. - Debit",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "CHASE",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "441104",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Jpmorgan Chase Bank N.a. - Debit",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "CHASE",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "441105",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Jpmorgan Chase Bank N.a. - Debit",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "CHASE",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "441524",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander S.a.",
+        "BR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER",
+        "BR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "443045",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pnc Bank, N.a.",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "PNC BANK N.A.",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "443047",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pnc Bank, N.a.",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "PNC BANK N.A.",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "443159",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Hong Leong Bank Berhad",
+        "MY",
+        "credit"
+      ],
+      "official": [
+        "HONG LEONG",
+        "MY",
+        "credit"
+      ]
+    },
+    {
+      "bin": "443264",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "U.s. Bank National Association",
+        "US",
+        "debit"
+      ],
+      "official": [
+        "USBANK",
+        "US",
+        "debit"
+      ]
+    },
+    {
+      "bin": "443415",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Family First Credit Union Limited",
+        "AU",
+        "debit"
+      ],
+      "official": [
+        "FAMILY FIRST CREDIT UNION",
+        "AU",
+        "debit"
+      ]
+    },
+    {
+      "bin": "443420",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Teachers Mutual Bank Limited",
+        "AU",
+        "debit"
+      ],
+      "official": [
+        "TEACHERS CREDIT UNION",
+        "AU",
+        "debit"
+      ]
+    },
+    {
+      "bin": "443469",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Police & Nurses Limited",
+        "AU",
+        "debit"
+      ],
+      "official": [
+        "POLICE & NURSES CREDIT SOCIETY",
+        "AU",
+        "debit"
+      ]
+    },
+    {
+      "bin": "444677",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "T.c. Ziraat Bankasi, A.s.",
+        "TR",
+        "credit"
+      ],
+      "official": [
+        "ZIRAAT BANKASI",
+        "TR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "446271",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of Scotland Plc",
+        "GB",
+        "debit"
+      ],
+      "official": [
+        "BANK OF SCOTLAND",
+        "GB",
+        "debit"
+      ]
+    },
+    {
+      "bin": "446291",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of Scotland Plc",
+        "GB",
+        "debit"
+      ],
+      "official": [
+        "HALIFAX",
+        "GB",
+        "debit"
+      ]
+    },
+    {
+      "bin": "446292",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Bank Of Scotland Plc",
+        "GB",
+        "debit"
+      ],
+      "official": [
+        "BANK OF SCOTLAND",
+        "GB",
+        "debit"
+      ]
+    },
+    {
+      "bin": "446332",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "U.s. Bank National Association-credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "CHEVRON FEDERAL CREDIT UNION",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "447752",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Credit Agricole Bank Polska S.a.",
+        "PL",
+        "credit"
+      ],
+      "official": [
+        "CREDIT AGRICOLE",
+        "PL",
+        "credit"
+      ]
+    },
+    {
+      "bin": "448559",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "U.s. Bank National Association-credit",
+        "US",
+        "credit"
+      ],
+      "official": [
+        "USBANK",
+        "US",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450198",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Mbna Limited",
+        "GB",
+        "credit"
+      ],
+      "official": [
+        "MBNA EUROPE BANK LTD",
+        "GB",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450606",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Mystate Bank Limited",
+        "AU",
+        "debit"
+      ],
+      "official": [
+        "MYSTATE FINANCIAL",
+        "AU",
+        "debit"
+      ]
+    },
+    {
+      "bin": "450843",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Macro S. A.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "MACRO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450875",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "The Co-operative Bank Plc",
+        "GB",
+        "debit"
+      ],
+      "official": [
+        "COOPERATIVE",
+        "GB",
+        "debit"
+      ]
+    },
+    {
+      "bin": "450947",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Targobank Ag",
+        "DE",
+        "credit"
+      ],
+      "official": [
+        "TARGO",
+        "DE",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450979",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander Argentina S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER RIO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450994",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Patagonia, S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "BANCO PATAGONIA",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "450995",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco Santander Argentina S.a.",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "SANTANDER RIO",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "451016",
+      "fields": [
+        "card_type"
+      ],
+      "existing": [
+        "ROYAL BANK OF CANADA",
+        "CA",
+        "charge"
+      ],
+      "official": [
+        "ROYAL BANK OF CANADA",
+        "CA",
+        "debit"
+      ]
+    },
+    {
+      "bin": "451786",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Banco De La Provincia De Buenos Aires",
+        "AR",
+        "credit"
+      ],
+      "official": [
+        "BANCO PROVINCIA",
+        "AR",
+        "credit"
+      ]
+    },
+    {
+      "bin": "453903",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Nordea Bank Abp",
+        "SE",
+        "debit"
+      ],
+      "official": [
+        "Nordea",
+        "SE",
+        "debit"
+      ]
+    },
+    {
+      "bin": "453904",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Nordea Bank Abp",
+        "SE",
+        "debit"
+      ],
+      "official": [
+        "Nordea",
+        "SE",
+        "debit"
+      ]
+    },
+    {
+      "bin": "454493",
+      "fields": [
+        "bank_name"
+      ],
+      "existing": [
+        "Pt Bank Hsbc Indonesia",
+        "ID",
+        "credit"
+      ],
+      "official": [
+        "HSBC",
+        "ID",
+        "credit"
+      ]
+    }
+  ],
+  "imported_at": "2026-12-01T03:59:27"
+}
